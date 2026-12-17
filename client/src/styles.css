@@ -325,3 +325,24 @@ main:has(.wp){max-width:1140px}
 .tm-filters.row{align-items:flex-end}.tm-filters label input{height:46px;margin-top:4px}
 .tm-filters .btn.ghost{height:46px;border-radius:14px;border:1px solid var(--line)}
 .tm-filters .btn[aria-pressed="true"]{background:var(--p);color:#fff}
+
+/* phones */
+@media(max-width:800px){
+  .app{overflow-x:hidden}
+  .app .nav{flex-wrap:wrap;row-gap:6px;padding:8px 10px}
+  .app .nav nav{order:3;width:100%;justify-content:space-between;gap:2px}
+  .app .nav nav a{flex:1;justify-content:center;padding:7px 4px;font-size:14px}
+  .app .tm-bell{position:static}
+  .app .tm-notes{left:0;right:0;width:auto}
+  .app main{padding:128px 12px 40px}
+  .app .card{padding:14px;border-radius:16px}
+  .app .card .row,.app .bar{flex-wrap:wrap}
+  .app .grid,.app .sc-cols{grid-template-columns:minmax(0,1fr)}
+  .app .grid>*,.app .ticket>*,.app .row>*{min-width:0}
+  .app .tm-head h2{font-size:32px}
+  .app .tm-find,.app .tm-filters label,.app .tm-filters input,.app .tm-filters .btn{width:100%;max-width:none}
+  .app .tm-place{height:150px}
+  .app .tm-chat{height:60vh;padding:10px}
+  .app .tm-msg{max-width:90%}
+  .app .tm-pics{grid-template-columns:1fr 1fr}
+}
